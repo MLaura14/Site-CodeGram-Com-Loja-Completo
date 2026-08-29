@@ -1,0 +1,110 @@
+.stories {
+    display: flex;
+
+    gap: 18px;
+
+    overflow-x: auto;
+
+    padding: 5px 3px 10px;
+}
+
+.story {
+    min-width: 80px;
+    text-align: center;
+}
+
+.story-avatar {
+    width: 64px;
+    height: 64px;
+
+    padding: 3px;
+
+    border-radius: 50%;
+
+    margin: 0 auto 7px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--azul-1),
+            var(--azul-2)
+        );
+}
+
+.story-avatar .avatar {
+    width: 100%;
+    height: 100%;
+
+    border: 3px solid white;
+}
+
+.story span,
+.story small {
+    display: block;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+.story span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.story small {
+    color: var(--texto-secundario);
+
+    font-size: 9px;
+
+    margin-top: 2px;
+}
+
+.story {
+    cursor: pointer;
+
+    transition:
+        transform .25s ease;
+}
+
+.story:hover {
+    transform: translateY(-5px);
+}
+
+.story-avatar {
+    overflow: hidden;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.story:hover .story-avatar {
+    transform: scale(1.07);
+
+    box-shadow:
+        0 8px 22px rgba(39,93,217,.2);
+}
+
+.story-avatar img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.story-visto .story-avatar {
+    background:
+        linear-gradient(
+            135deg,
+            #AAB3C2,
+            #D4D9E2
+        );
+}

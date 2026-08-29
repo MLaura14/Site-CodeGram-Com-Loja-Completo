@@ -1,0 +1,333 @@
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    height: 100vh;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--gradiente);
+    color: white;
+
+    box-sizing: border-box;
+
+    z-index: 10;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: thin;
+
+    transition:
+        width 0.3s ease,
+        min-width 0.3s ease,
+        padding 0.3s ease;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    margin-bottom: 55px;
+
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    font-size: 16px;
+}
+
+.logo-img {
+    width: 42px;
+    height: 42px;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+.logo:hover .logo-img {
+    transform: rotate(-5deg) scale(1.07);
+
+    filter:
+        drop-shadow(
+            0 5px 12px rgba(255, 255, 255, 0.25)
+        );
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.menu {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    flex-shrink: 0;
+}
+
+.menu-item {
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 14px 16px;
+
+    border-radius: 14px;
+
+    font-size: 14px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+
+    box-sizing: border-box;
+}
+
+.menu-item span:first-child {
+    font-size: 20px;
+
+    width: 22px;
+    min-width: 22px;
+
+    text-align: center;
+
+    flex-shrink: 0;
+}
+
+.menu-item .icone-loja {
+    font-size: 18px;
+
+    width: 22px;
+    min-width: 22px;
+
+    text-align: center;
+}
+
+.menu-item:hover {
+    background: rgba(255, 255, 255, 0.13);
+
+    color: white;
+
+    transform: translateX(3px);
+}
+
+.menu-item.ativo {
+    background: rgba(255, 255, 255, 0.18);
+
+    color: white;
+
+    font-weight: 700;
+}
+
+
+/* =========================
+   PARTE INFERIOR
+========================= */
+
+.sidebar-bottom {
+    margin-top: auto;
+
+    flex-shrink: 0;
+}
+
+.mini-profile {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+    padding: 14px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-sizing: border-box;
+}
+
+.mini-profile strong,
+.mini-profile small {
+    display: block;
+}
+
+.mini-profile small {
+    opacity: 0.65;
+
+    margin-top: 3px;
+}
+
+.mini-profile .avatar {
+    overflow: hidden;
+
+    flex-shrink: 0;
+}
+
+.mini-profile .avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+.main {
+    margin-left: 245px;
+
+    width: calc(100% - 245px);
+
+    min-height: 100vh;
+
+    box-sizing: border-box;
+
+    transition:
+        margin-left 0.3s ease,
+        width 0.3s ease;
+}
+
+
+/* =========================
+   SIDEBAR FECHADA
+========================= */
+
+body.sidebar-fechada .sidebar {
+    width: 75px;
+    min-width: 75px;
+
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+body.sidebar-fechada .main {
+    margin-left: 75px;
+
+    width: calc(100% - 75px);
+}
+
+
+/* =========================
+   ESCONDER TEXTOS
+========================= */
+
+body.sidebar-fechada .logo span:last-child,
+body.sidebar-fechada .menu-item span:last-child,
+body.sidebar-fechada .mini-profile > div:last-child {
+    display: none;
+}
+
+
+/* =========================
+   CENTRALIZAR LOGO
+========================= */
+
+body.sidebar-fechada .logo {
+    justify-content: center;
+
+    gap: 0;
+}
+
+
+/* =========================
+   CENTRALIZAR ÍCONES
+========================= */
+
+body.sidebar-fechada .menu-item {
+    justify-content: center;
+
+    gap: 0;
+
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+body.sidebar-fechada .menu-item span:first-child {
+    display: block;
+}
+
+
+/* =========================
+   CENTRALIZAR PERFIL
+========================= */
+
+body.sidebar-fechada .mini-profile {
+    justify-content: center;
+
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+/* =========================
+   ROLAGEM
+========================= */
+
+.sidebar {
+    overscroll-behavior: contain;
+}
+
+.mini-profile {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.top-profile {
+    text-decoration: none;
+    color: inherit;
+}

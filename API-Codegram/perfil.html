@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil - Marisa Blomqvist | CodeGram</title>
+
+    <!-- ÍCONE DA ABA -->
+    <link rel="icon" type="image/png" href="./img/computer.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/sidebar.css">
+    <link rel="stylesheet" href="./css/topbar.css">
+    <link rel="stylesheet" href="./css/perfil.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+        <div class="logo">
+
+            <img
+                src="./img/computerbran.png"
+                alt="Logo CodeGram"
+                class="logo-img"
+            >
+
+            <span>CodeGram</span>
+
+        </div>
+
+
+        <!-- MENU -->
+        <nav class="menu">
+
+            <!-- INÍCIO -->
+            <button
+                class="menu-item"
+                onclick="window.location.href='./index.html'"
+            >
+                <span>⌂</span>
+                <span>Início</span>
+            </button>
+
+
+            <!-- EXPLORAR -->
+            <button class="menu-item">
+                <span>⌕</span>
+                <span>Explorar</span>
+            </button>
+
+
+            <!-- PESSOAS -->
+            <button class="menu-item">
+                <span>♙</span>
+                <span>Pessoas</span>
+            </button>
+
+
+            <!-- LOCALIZAÇÕES -->
+            <button class="menu-item">
+                <span>◎</span>
+                <span>Localizações</span>
+            </button>
+
+
+            <!-- CODEGRAM PULSE -->
+            <button class="menu-item">
+                <span>▥</span>
+                <span>CodeGram Pulse</span>
+            </button>
+
+
+            <!-- MINHA LOJA -->
+            <button
+                class="menu-item"
+                onclick="window.location.href='./loja.html'"
+            >
+                <span class="icone-loja">🛒︎</span>
+                <span>Minha Loja</span>
+            </button>
+
+        </nav>
+
+
+        <!-- PARTE INFERIOR -->
+        <div class="sidebar-bottom">
+
+            <!-- CONFIGURAÇÕES -->
+            <button class="menu-item">
+                <span>⚙</span>
+                <span>Configurações</span>
+            </button>
+
+
+            <!-- PERFIL -->
+            <a
+                href="./perfil.html"
+                class="mini-profile"
+            >
+
+                <div class="avatar avatar-pequeno">
+
+                    <img
+                        src="./img/perfil Marisa.jpg"
+                        alt="Perfil Marisa"
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <strong>Marisa Blomqvist</strong>
+
+                    <small>Dev Designer</small>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         CONTEÚDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="main">
+
+
+        <!-- =================================================
+             TOPBAR
+        ================================================== -->
+
+        <header class="topbar">
+
+            <!-- ESQUERDA -->
+            <div class="topbar-left">
+
+                <!-- BOTÃO SIDEBAR -->
+                <button
+                    class="sidebar-toggle"
+                    id="sidebarToggle"
+                    type="button"
+                >
+                    ☰
+                </button>
+
+
+                <!-- PESQUISA -->
+                <div class="search">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        placeholder="Pesquisar..."
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- AÇÕES DA DIREITA -->
+            <div class="top-actions">
+
+                <!-- FAVORITOS -->
+                <button
+                    class="top-button"
+                    type="button"
+                >
+                    ♡
+                </button>
+
+
+                <!-- NOTIFICAÇÕES -->
+                <button
+                    class="top-button"
+                    type="button"
+                >
+                    ♧
+                </button>
+
+
+                <!-- FOTO DO PERFIL -->
+                <a
+                    href="./perfil.html"
+                    class="top-profile"
+                >
+
+                    <div class="avatar avatar-pequeno">
+
+                        <img
+                            src="./img/perfil Marisa.jpg"
+                            alt="Perfil Marisa"
+                        >
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             PERFIL
+        ================================================== -->
+
+        <section class="perfil">
+
+
+            <!-- CABEÇALHO DO PERFIL -->
+            <div class="perfil-header">
+
+
+                <!-- FOTO GRANDE -->
+                <div class="perfil-avatar">
+
+                    <img
+                        src="./img/perfil Marisa.jpg"
+                        alt="Perfil Marisa"
+                    >
+
+                </div>
+
+
+                <!-- INFORMAÇÕES -->
+                <div class="perfil-info">
+
+
+                    <!-- NOME -->
+                    <div class="perfil-nome">
+
+                        <div>
+
+                            <h1>Marisa Blomqvist</h1>
+
+                            <span>@marisablomqvist</span>
+
+                        </div>
+
+
+                        <button
+                            class="editar-perfil"
+                            type="button"
+                        >
+                            Editar perfil
+                        </button>
+
+                    </div>
+
+
+                    <!-- BIO -->
+                    <p class="perfil-bio">
+                        Dev Designer 💻
+                    </p>
+
+
+                    <!-- DETALHES -->
+                    <div class="perfil-detalhes">
+
+                        <span>
+                            🆔 ID: 01
+                        </span>
+
+                        <span>
+                            💻 Desenvolvedora
+                        </span>
+
+                    </div>
+
+
+                    <!-- ESTATÍSTICAS -->
+                    <div class="perfil-estatisticas">
+
+                        <span>
+                            <strong>12</strong>
+                            Publicações
+                        </span>
+
+                        <span>
+                            <strong>248</strong>
+                            Seguidores
+                        </span>
+
+                        <span>
+                            <strong>180</strong>
+                            Seguindo
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ABAS
+            ================================================== -->
+
+            <div class="perfil-abas">
+
+                <button
+                    class="aba ativo"
+                    data-aba="publicacoes"
+                    type="button"
+                >
+                    Publicações
+                </button>
+
+
+                <button
+                    class="aba"
+                    data-aba="produtos"
+                    type="button"
+                >
+                    Produtos
+                </button>
+
+
+                <button
+                    class="aba"
+                    data-aba="pedidos"
+                    type="button"
+                >
+                    📦 Pedidos
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CONTEÚDO DAS ABAS
+            ================================================== -->
+
+            <div class="conteudo-abas">
+
+
+                <!-- =================================================
+                     PUBLICAÇÕES
+                ================================================== -->
+
+                <section
+                    class="conteudo-aba ativo"
+                    id="aba-publicacoes"
+                >
+
+                    <div class="section-title">
+
+                        <div>
+
+                            <span class="eyebrow">
+                                COMMUNITY
+                            </span>
+
+                            <h2>
+                                📝 Publicações
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="publicacoes">
+
+                        <div class="card-publicacao">
+
+                            <h3>
+                                Projeto CodeGram
+                            </h3>
+
+                            <p>
+                                Desenvolvendo uma nova experiência
+                                para a comunidade 💻
+                            </p>
+
+                        </div>
+
+
+                        <div class="card-publicacao">
+
+                            <h3>
+                                Meu novo projeto
+                            </h3>
+
+                            <p>
+                                Interface desenvolvida com HTML,
+                                CSS e JavaScript.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     PRODUTOS
+                ================================================== -->
+
+                <section
+                    class="conteudo-aba"
+                    id="aba-produtos"
+                >
+
+                    <div class="section-title">
+
+                        <div>
+
+                            <span class="eyebrow">
+                                CODEGRAM STORE
+                            </span>
+
+                            <h2>
+                                🛍️ Meus Produtos
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="produtos-perfil">
+
+                        <div class="card-produto">
+
+                            <h3>
+                                Produto 1
+                            </h3>
+
+                            <p>
+                                Produto disponível na loja.
+                            </p>
+
+                        </div>
+
+
+                        <div class="card-produto">
+
+                            <h3>
+                                Produto 2
+                            </h3>
+
+                            <p>
+                                Produto disponível na loja.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     PEDIDOS
+                ================================================== -->
+
+                <section
+                    class="conteudo-aba"
+                    id="aba-pedidos"
+                >
+
+                    <div class="section-title">
+
+                        <div>
+
+                            <span class="eyebrow">
+                                MINHA CONTA
+                            </span>
+
+                            <h2>
+                                📦 Meus Pedidos
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PEDIDOS -->
+                    <div id="pedidos">
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script type="module" src="./js/sidebar.js"></script>
+
+<script type="module" src="./js/perfil.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeGram Loja</title>
+
+<link rel="icon" type="image/png" href="./img/computer.png">
+
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/sidebar.css">
+    <link rel="stylesheet" href="./css/topbar.css">
+    <link rel="stylesheet" href="./css/loja.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <img
+                    src="./img/computerbran.png"
+                    alt="Logo CodeGram"
+                    class="logo-img"
+                >
+
+                <span>CodeGram</span>
+
+            </div>
+
+
+            <nav class="menu">
+
+                <!-- INÍCIO -->
+
+                <button
+                    class="menu-item"
+                    onclick="window.location.href='./index.html'"
+                >
+
+                    <span>⌂</span>
+                    <span>Início</span>
+
+                </button>
+
+
+                <!-- EXPLORAR -->
+
+                <button class="menu-item">
+
+                    <span>⌕</span>
+                    <span>Explorar</span>
+
+                </button>
+
+
+                <!-- PESSOAS -->
+
+                <button class="menu-item">
+
+                    <span>♙</span>
+                    <span>Pessoas</span>
+
+                </button>
+
+
+                <!-- LOCALIZAÇÕES -->
+
+                <button class="menu-item">
+
+                    <span>◎</span>
+                    <span>Localizações</span>
+
+                </button>
+
+
+                <!-- CODEGRAM PULSE -->
+
+                <button class="menu-item">
+
+                    <span>▥</span>
+                    <span>CodeGram Pulse</span>
+
+                </button>
+
+
+                <!-- LOJA -->
+
+                <button
+                    class="menu-item ativo"
+                >
+
+                    <span class="icone-loja">🛒︎</span>
+                    <span>Minha Loja</span>
+
+                </button>
+
+            </nav>
+
+
+            <!-- =========================
+                 PARTE INFERIOR
+            ========================== -->
+
+            <div class="sidebar-bottom">
+
+                <button class="menu-item">
+
+                    <span>⚙</span>
+                    <span>Configurações</span>
+
+                </button>
+
+
+                <!-- PERFIL -->
+
+                <a
+                    href="./perfil.html"
+                    class="mini-profile"
+                >
+
+                    <div class="avatar avatar-pequeno">
+
+                        <img
+                            src="./img/perfil Marisa.jpg"
+                            alt="Perfil Marisa Blomqvist"
+                        >
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>Marisa Blomqvist</strong>
+
+                        <small>Dev Designer</small>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =========================
+             CONTEÚDO PRINCIPAL
+        ========================== -->
+
+        <main class="main">
+
+
+            <!-- =========================
+                 TOPBAR
+            ========================== -->
+
+            <header class="topbar">
+
+
+                <!-- BOTÃO DO SIDEBAR -->
+
+                <button
+                    class="sidebar-toggle"
+                    id="sidebarToggle"
+                >
+
+                    ☰
+
+                </button>
+
+
+                <!-- LOGO MOBILE -->
+
+                <div class="mobile-logo">
+
+                    <img
+                        src="./img/2.jpg"
+                        alt="CodeGram"
+                        class="mobile-logo-img"
+                    >
+
+                </div>
+
+
+                <!-- PESQUISA -->
+
+                <div class="search">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        placeholder="Pesquisar produtos..."
+                    >
+
+                </div>
+
+
+                <!-- AÇÕES -->
+
+                <div class="top-actions">
+
+                    <button class="top-button">
+
+                        ♡
+
+                    </button>
+
+
+                    <button class="top-button">
+
+                        ♧
+
+                    </button>
+
+
+                    <!-- FOTO DO PERFIL -->
+
+                    <a
+                        href="./perfil.html"
+                        class="top-profile"
+                    >
+
+                        <div class="avatar avatar-pequeno">
+
+                            <img
+                                src="./img/perfil Marisa.jpg"
+                                alt="Perfil Marisa Blomqvist"
+                            >
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- =========================
+                 LOJA
+            ========================== -->
+
+            <section class="loja-conteudo">
+
+
+                <div class="loja-titulo">
+
+                    <span class="eyebrow">
+
+                        CODEGRAM STORE
+
+                    </span>
+
+
+                    <h1>
+
+                        🛒 Loja
+
+                    </h1>
+
+
+                    <p>
+
+                        Confira os produtos disponíveis no CodeGram.
+
+                    </p>
+
+                </div>
+
+
+                <!-- PRODUTOS DA API -->
+
+                <div id="produtos"></div>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT DA LOJA -->
+
+    <script type="module" src="./js/loja.js"></script>
+
+
+    <!-- JAVASCRIPT DO SIDEBAR -->
+
+    <script src="./js/sidebar.js"></script>
+
+
+</body>
+
+</html>

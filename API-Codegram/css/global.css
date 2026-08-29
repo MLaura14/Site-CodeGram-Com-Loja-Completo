@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-1: #1F87D6;
+    --azul-2: #3131DD;
+    --azul-3: #275DD9;
+
+    --azul-claro: #F3F7FC;
+    --azul-suave: #EAF3FC;
+
+    --branco: #FFFFFF;
+
+    --texto: #172033;
+    --texto-secundario: #7A8498;
+
+    --borda: #E4EAF2;
+
+    --sombra: 0 10px 30px rgba(39, 93, 217, 0.08);
+
+    --gradiente: linear-gradient(
+        135deg,
+        var(--azul-2),
+        var(--azul-3),
+        var(--azul-1)
+    );
+
+    --raio: 22px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--azul-claro);
+    color: var(--texto);
+    min-height: 100vh;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* AVATARES */
+
+.avatar {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-weight: 800;
+
+    background: linear-gradient(
+        135deg,
+        var(--azul-1),
+        var(--azul-2)
+    );
+
+    box-shadow:
+        0 5px 15px rgba(49, 49, 221, .2);
+}
+
+.avatar-pequeno {
+    width: 38px;
+    height: 38px;
+    font-size: 12px;
+}
+
+.avatar-grande {
+    width: 76px;
+    height: 76px;
+    font-size: 23px;
+    border: 5px solid white;
+}
+
+
+/* TEXTO DE APOIO */
+
+.eyebrow {
+    display: block;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+
+    margin-bottom: 7px;
+
+    color: var(--azul-1);
+}

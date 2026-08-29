@@ -1,0 +1,128 @@
+.main {
+    margin-left: 245px;
+
+    width: calc(100% - 245px);
+
+    min-height: 100vh;
+}
+
+.dashboard {
+    width: 100%;
+    padding: 35px 40px 60px;
+}
+
+/* WELCOME */
+
+.welcome {
+   width: 100%;
+   aspect-ratio: 2560 / 830;
+
+    padding: 32px;
+
+    border-radius: var(--raio);
+
+    color: white;
+
+    background-image:
+        url("../img/banner-CodeGram.png");
+
+    background-size: 100% 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    position: relative;
+
+    border-radius: var(--raio);
+}
+
+.welcome::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+
+    right: -80px;
+    top: -90px;
+
+    display: none;
+
+    background: rgba(255,255,255,.12);
+}
+
+.welcome-icon {
+    display: none;
+}
+
+.welcome .eyebrow {
+    color: rgba(255,255,255,.7);
+}
+
+.welcome h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: rgba(255,255,255,.75);
+    font-size: 14px;
+}
+
+.welcome-icon {
+    width: 100px;
+    height: 100px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.12);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 25px;
+
+    transform: rotate(8deg);
+
+    z-index: 1;
+}
+
+
+/* TÍTULOS DAS SEÇÕES */
+
+.destaques,
+.feed {
+    margin-top: 32px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 17px;
+}
+
+.section-title h2 {
+    font-size: 20px;
+}
+
+.section-title button {
+    border: none;
+    background: transparent;
+
+    color: var(--azul-3);
+
+    font-weight: 700;
+}
